@@ -162,7 +162,9 @@ physicsnemo-learning-journey/
       notes.md         theory in your own words
       project/         code
       results/         plots and small outputs
-  cheatsheets/         commands and formulas to reuse
+  cheatsheets/
+    README.md          index: find a note by task or by question
+    task-01-git-setup/ cheat sheets for that task
   capstone/            final project
 ```
 

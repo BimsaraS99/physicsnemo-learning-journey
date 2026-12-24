@@ -209,7 +209,7 @@ git restore README.md
 
 ### Step 9: Make a cheat sheet and push
 
-Create `cheatsheets/git.md`. List each Git command you used, with one line on what it does. Then
+Create `cheatsheets/task-01-git-setup/git.md`. List each Git command you used, with one line on what it does. Then
 stage, commit and push **without looking at the steps above**. That is the real test.
 
 See your history:
@@ -222,7 +222,7 @@ git log --oneline
 
 - [ ] `README.md`, `.gitignore` and `COURSE_PLAN.md` are on GitHub
 - [ ] `notes.md` is written in your own words
-- [ ] `cheatsheets/git.md` exists
+- [ ] `cheatsheets/task-01-git-setup/git.md` exists
 - [ ] There are at least three commits with clear messages
 - [ ] Your commits use the `noreply` email address
 

@@ -29,14 +29,13 @@ The full path has 38 tasks: see the [course plan](COURSE_PLAN.md).
 
 **New to this topic? Start with the first one.**
 
-- [PhysicsNeMo overview](cheatsheets/physicsnemo-overview.md): what it is, how it learns and when to use it
-- [Physics-informed training](cheatsheets/physics-informed-training.md): how an equation is used to train a model
-- [Git](cheatsheets/git.md): everyday commands
+- [PhysicsNeMo overview](cheatsheets/task-00-introduction/physicsnemo-overview.md): what it is, how it learns and when to use it
+- [Cheat sheet index](cheatsheets/README.md): find any note by task or by question
 
 ## Repo contents
 
 - `tasks/`: the lesson, notes and project for each task
-- `cheatsheets/`: short answers and commands to look up
+- `cheatsheets/`: short answers and commands, in one folder per task
 - `COURSE_PLAN.md`: the full plan
 
 ## Tools

@@ -1,7 +1,7 @@
 # PhysicsNeMo overview cheat sheet
 
 Simple answers to the questions I asked when I started learning PhysicsNeMo. No AI or physics
-background is needed. The full lesson is [Task 00](../tasks/task-00-introduction/LESSON.md).
+background is needed. The full lesson is [Task 00](../../tasks/task-00-introduction/LESSON.md).
 
 Temperatures and times in the examples are made up to explain the ideas, unless a source is given.
 
@@ -260,4 +260,4 @@ includes simple networks too, and it starts to help when the problem is harder:
 | Inverse problem | Working back from the effect to the cause |
 | Mesh | A shape cut into small pieces for calculation |
 
-**Next:** [Task 02, train a first PhysicsNeMo model](../tasks/task-02-first-model/LESSON.md)
+**Next:** [Task 02, train a first PhysicsNeMo model](../../tasks/task-02-first-model/LESSON.md)

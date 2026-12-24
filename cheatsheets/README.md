@@ -1,0 +1,50 @@
+# Cheat sheet index
+
+Start here to find something you forgot. Each task has its own folder, with the same name as its folder
+in `tasks/`.
+
+To search all notes on GitHub, press `/` on the repo page and type a word.
+
+## By task
+
+| Task | Cheat sheet | What is inside |
+|---|---|---|
+| 00 Introduction | [PhysicsNeMo overview](task-00-introduction/physicsnemo-overview.md) | What it is, how it learns, when to use it |
+| 00 Introduction | [Physics-informed training](task-00-introduction/physics-informed-training.md) | How an equation is used to train a model |
+| 01 Git setup | [Git](task-01-git-setup/git.md) | Everyday commands, undo, new repo |
+
+## By question
+
+### Basics
+
+- [What is PhysicsNeMo?](task-00-introduction/physicsnemo-overview.md#1-what-is-physicsnemo)
+- [What is it used for?](task-00-introduction/physicsnemo-overview.md#2-what-is-it-used-for)
+- [How can it help a CMMS?](task-00-introduction/physicsnemo-overview.md#3-how-can-it-help-a-cmms)
+- [If a sensor measures the temperature, why train a model?](task-00-introduction/physicsnemo-overview.md#4-if-a-sensor-measures-the-temperature-why-train-a-model)
+- [What does this word mean?](task-00-introduction/physicsnemo-overview.md#words-to-know)
+
+### Training and ground truth
+
+- [How can an AI model learn to predict temperature?](task-00-introduction/physicsnemo-overview.md#5-how-can-an-ai-model-learn-to-predict-temperature)
+- [What are the inputs and outputs?](task-00-introduction/physicsnemo-overview.md#6-what-are-the-inputs-and-outputs)
+- [Where does the ground truth come from?](task-00-introduction/physicsnemo-overview.md#7-where-does-the-ground-truth-come-from)
+- [How do I create a simulation?](task-00-introduction/physicsnemo-overview.md#8-how-do-i-create-a-simulation)
+
+### Physics in the model
+
+- [Does the equation go in the loss or the architecture?](task-00-introduction/physics-informed-training.md#1-where-does-the-equation-go-the-loss-or-the-architecture)
+- [How is the physics error calculated?](task-00-introduction/physics-informed-training.md#2-how-is-the-physics-error-calculated)
+- [Can the architecture change too?](task-00-introduction/physics-informed-training.md#3-can-the-architecture-change-too)
+
+### Choosing a method
+
+- [If we have an equation, why use AI?](task-00-introduction/physicsnemo-overview.md#9-if-we-have-an-equation-why-use-ai)
+- [If we have a simulation, why use AI?](task-00-introduction/physicsnemo-overview.md#10-if-we-have-a-simulation-why-use-ai)
+- [Why not use a simple neural network?](task-00-introduction/physicsnemo-overview.md#11-why-not-use-a-simple-neural-network)
+- [Which method should I use?](task-00-introduction/physicsnemo-overview.md#which-method-should-i-use)
+
+### Git
+
+- [Everyday commands](task-01-git-setup/git.md#every-day)
+- [How do I undo a change?](task-01-git-setup/git.md#undo)
+- [How do I start a new repo?](task-01-git-setup/git.md#start-a-new-repo)
