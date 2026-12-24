@@ -12,6 +12,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 00 Introduction | [PhysicsNeMo overview](task-00-introduction/physicsnemo-overview.md) | What it is, how it learns, when to use it |
 | 00 Introduction | [Physics-informed training](task-00-introduction/physics-informed-training.md) | How an equation is used to train a model |
 | 01 Git setup | [Git](task-01-git-setup/git.md) | Everyday commands, undo, new repo |
+| 02 First model | [First model](task-02-first-model/first-model.md) | What the training script does, PyTorch compared with PhysicsNeMo |
 
 ## By question
 
@@ -29,6 +30,8 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [What are the inputs and outputs?](task-00-introduction/physicsnemo-overview.md#6-what-are-the-inputs-and-outputs)
 - [Where does the ground truth come from?](task-00-introduction/physicsnemo-overview.md#7-where-does-the-ground-truth-come-from)
 - [How do I create a simulation?](task-00-introduction/physicsnemo-overview.md#8-how-do-i-create-a-simulation)
+- [What does the Task 02 script do?](task-02-first-model/first-model.md#1-what-does-the-task-02-script-do)
+- [What does the training output mean?](task-02-first-model/first-model.md#2-what-does-the-output-mean)
 
 ### Physics in the model
 
@@ -41,6 +44,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [If we have an equation, why use AI?](task-00-introduction/physicsnemo-overview.md#9-if-we-have-an-equation-why-use-ai)
 - [If we have a simulation, why use AI?](task-00-introduction/physicsnemo-overview.md#10-if-we-have-a-simulation-why-use-ai)
 - [Why not use a simple neural network?](task-00-introduction/physicsnemo-overview.md#11-why-not-use-a-simple-neural-network)
+- [What is the difference between a PyTorch network and a PhysicsNeMo model?](task-02-first-model/first-model.md#3-what-is-the-difference-between-a-pytorch-network-and-a-physicsnemo-model)
 - [Which method should I use?](task-00-introduction/physicsnemo-overview.md#which-method-should-i-use)
 
 ### Git

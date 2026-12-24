@@ -92,7 +92,7 @@ uv venv ~/venvs/physicsnemo --python 3.12
 source ~/venvs/physicsnemo/bin/activate
 ```
 
-**4. Install PhysicsNeMo.** This is a download of several gigabytes:
+**4. Install PhysicsNeMo.** This downloads about 3.4 GB:
 
 ```bash
 uv pip install "nvidia-physicsnemo[sym]" matplotlib
@@ -105,6 +105,9 @@ python -c "import torch, physicsnemo; print(physicsnemo.__version__, torch.cuda.
 ```
 
 You should see a version number and `True`. `True` means PyTorch can use your GPU.
+
+Tested on 2026-12-24 with PhysicsNeMo 2.3.0, PyTorch 2.16.0 and Python 3.12 on an RTX 5050 Laptop GPU.
+The project script below runs in about 30 seconds.
 
 ## Part 3: Project
 
