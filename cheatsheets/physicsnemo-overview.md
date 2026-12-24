@@ -136,6 +136,7 @@ inputs in daily use, because what the model learned is stored in its weights.
 **How can an equation replace the true answer?** To solve `x + 3 = 10`, suppose the guess is `x = 5`.
 We know it is wrong without knowing the answer, because 5 + 3 is 8. A physics-informed model (PINN)
 learns in the same way. Its target is not "95 °C", but "equation error = 0".
+More detail: [physics-informed training](physics-informed-training.md).
 
 **For complex machines, the usual path is:**
 
