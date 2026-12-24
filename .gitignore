@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Large or generated files
+data/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.mdlus
+
+# Editor
+.vscode/

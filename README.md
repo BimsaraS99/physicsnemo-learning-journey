@@ -1,0 +1,35 @@
+# PhysicsNeMo learning journey
+
+Learning [NVIDIA PhysicsNeMo](https://github.com/NVIDIA/physicsnemo) from zero, one task at a time.
+Each task has theory, notes and a small project.
+
+## What is PhysicsNeMo?
+
+PhysicsNeMo is an open-source Python library, built on PyTorch, for training AI models that learn
+physics such as heat, vibration and fluid flow. A model can learn from data, from the physics
+equation itself, or from both.
+
+## Why this project?
+
+The goal is a physics-informed digital twin of an electric motor for a maintenance management system
+(CMMS). It should estimate conditions that sensors cannot measure directly, then raise a work order
+before the equipment fails.
+
+## Progress
+
+| Task | Topic | Status |
+|---|---|---|
+| 01 | [Git basics](tasks/task-01-git-setup/LESSON.md) | Done |
+| 02 | [Environment and first PhysicsNeMo model](tasks/task-02-first-model/LESSON.md) | In progress |
+
+The full path has 37 tasks: see the [course plan](COURSE_PLAN.md).
+
+## Repo contents
+
+- `tasks/`: the lesson, notes and project for each task
+- `cheatsheets/`: commands and formulas to reuse
+- `COURSE_PLAN.md`: the full plan
+
+## Tools
+
+Python, PyTorch, PhysicsNeMo, Ubuntu 24.04 on WSL, NVIDIA RTX 5050 Laptop GPU (8 GB)
