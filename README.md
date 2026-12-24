@@ -25,10 +25,17 @@ before the equipment fails.
 
 The full path has 38 tasks: see the [course plan](COURSE_PLAN.md).
 
+## Cheat sheets
+
+**New to this topic? Start with the first one.**
+
+- [PhysicsNeMo overview](cheatsheets/physicsnemo-overview.md): what it is, how it learns and when to use it
+- [Git](cheatsheets/git.md): everyday commands
+
 ## Repo contents
 
 - `tasks/`: the lesson, notes and project for each task
-- `cheatsheets/`: commands and formulas to reuse
+- `cheatsheets/`: short answers and commands to look up
 - `COURSE_PLAN.md`: the full plan
 
 ## Tools
