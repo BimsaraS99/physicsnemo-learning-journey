@@ -19,10 +19,11 @@ before the equipment fails.
 
 | Task | Topic | Status |
 |---|---|---|
+| 00 | [Introduction to PhysicsNeMo](tasks/task-00-introduction/LESSON.md) | In progress |
 | 01 | [Git basics](tasks/task-01-git-setup/LESSON.md) | Done |
-| 02 | [Environment and first PhysicsNeMo model](tasks/task-02-first-model/LESSON.md) | In progress |
+| 02 | [Environment and first PhysicsNeMo model](tasks/task-02-first-model/LESSON.md) | Next |
 
-The full path has 37 tasks: see the [course plan](COURSE_PLAN.md).
+The full path has 38 tasks: see the [course plan](COURSE_PLAN.md).
 
 ## Repo contents
 

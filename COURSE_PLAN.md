@@ -36,7 +36,7 @@ Do not skip the notes. They are what you will come back to later.
 
 | Phase | Topic | Tasks |
 |---|---|---|
-| 0 | Setup and Git | 01-02 |
+| 0 | Introduction, setup and Git | 00-02 |
 | 1 | Python for science | 03-05 |
 | 2 | The maths you need | 06-08 |
 | 3 | Physics and simulation | 09-12 |
@@ -48,10 +48,11 @@ Do not skip the notes. They are what you will come back to later.
 | 9 | Advanced topics | 30-32 |
 | 10 | Final project: equipment digital twin | 33-37 |
 
-## Phase 0: Setup and Git
+## Phase 0: Introduction, setup and Git
 
 | Task | Learn | Project | Done when |
 |---|---|---|---|
+| 00 | What PhysicsNeMo is, how it works, uses and limits | Explain it simply and choose a maintenance use case | Your notes cover all three parts |
 | 01 | Git basics: commit, push, README, `.gitignore` | Set up this repo and write your first note | The repo is on GitHub with a README and one note |
 | 02 | WSL, virtual environments, GPU, what a surrogate model is | Install PhysicsNeMo and train your first model on motor cooling | The model is saved, reloaded and plotted against the true curve |
 
@@ -192,7 +193,7 @@ the main library, so many older tutorials no longer match. Use the official link
 
 ## Progress
 
-- [ ] Phase 0: Setup and Git
+- [ ] Phase 0: Introduction, setup and Git
 - [ ] Phase 1: Python for science
 - [ ] Phase 2: The maths you need
 - [ ] Phase 3: Physics and simulation
