@@ -12,7 +12,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 00 Introduction | [PhysicsNeMo overview](task-00-introduction/physicsnemo-overview.md) | What it is, how it learns, when to use it |
 | 00 Introduction | [Physics-informed training](task-00-introduction/physics-informed-training.md) | How an equation is used to train a model |
 | 01 Git setup | [Git](task-01-git-setup/git.md) | Everyday commands, undo, new repo |
-| 02 First model | [First model](task-02-first-model/first-model.md) | What the training script does, PyTorch compared with PhysicsNeMo |
+| 02 First model | [First model](task-02-first-model/first-model.md) | What the training script does, PyTorch compared with PhysicsNeMo, when to trust a model |
 
 ## By question
 
@@ -32,6 +32,8 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [How do I create a simulation?](task-00-introduction/physicsnemo-overview.md#8-how-do-i-create-a-simulation)
 - [What does the Task 02 script do?](task-02-first-model/first-model.md#1-what-does-the-task-02-script-do)
 - [What does the training output mean?](task-02-first-model/first-model.md#2-what-does-the-output-mean)
+- [Why can a low loss hide a poor model?](task-02-first-model/first-model.md#why-can-a-low-loss-hide-a-poor-model)
+- [Why did the model fail outside its training range?](task-02-first-model/first-model.md#why-did-the-model-fail-after-60-minutes)
 
 ### Physics in the model
 

@@ -21,7 +21,8 @@ before the equipment fails.
 |---|---|---|
 | 00 | [Introduction to PhysicsNeMo](tasks/task-00-introduction/LESSON.md) | In progress |
 | 01 | [Git basics](tasks/task-01-git-setup/LESSON.md) | Done |
-| 02 | [Environment and first PhysicsNeMo model](tasks/task-02-first-model/LESSON.md) | Next |
+| 02 | [Environment and first PhysicsNeMo model](tasks/task-02-first-model/LESSON.md) | Done |
+| 03 | [Python basics: equipment log](tasks/task-03-python-basics/LESSON.md) | Next |
 
 The full path has 38 tasks: see the [course plan](COURSE_PLAN.md).
 

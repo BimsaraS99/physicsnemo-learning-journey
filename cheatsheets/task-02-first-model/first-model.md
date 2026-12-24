@@ -1,7 +1,7 @@
 # First model cheat sheet
 
-What happens when you train a small model, and how PhysicsNeMo differs from plain PyTorch. The full
-code is in the [Task 02 lesson](../../tasks/task-02-first-model/LESSON.md).
+What happens when you train a small model, how PhysicsNeMo differs from plain PyTorch, and when a model
+can be trusted. The full code is in the [Task 02 lesson](../../tasks/task-02-first-model/LESSON.md).
 
 ## 1. What does the Task 02 script do?
 
@@ -80,8 +80,50 @@ some machines for physics already assembled.
 
 Task 02 uses PhysicsNeMo on an easy problem to learn the tools before the harder ones.
 
+## 4. What did the experiments show?
+
+Each experiment broke the model on purpose. The full results are in the
+[Task 02 notes](../../tasks/task-02-first-model/notes.md).
+
+| Experiment | Worst error | Lesson |
+|---|---|---|
+| Normal | 2.25 °C | Enough data and enough training |
+| Only 20 samples | 9.29 °C | A low loss can hide a poor model |
+| Only 201 steps | 16.91 °C | The model stopped before it finished learning |
+| 180 minutes | About 27 °C, at 180 minutes | Do not trust a model outside its training range |
+
+### Why can a low loss hide a poor model?
+
+The loss is measured on the **training** data. With 20 samples the loss was still very small, but the
+worst error on new data was about four times bigger than normal. The model fitted its few examples and
+guessed badly in the gaps. This is why we test on unseen data.
+
+### Why did the model fail after 60 minutes?
+
+It only saw times from 0 to 60 minutes. For a cooling rate of 0.05:
+
+| Time | Exact | Model |
+|---|---|---|
+| 60 minutes | 28.3 °C | 27.9 °C |
+| 90 minutes | 25.7 °C | 25.8 °C |
+| 120 minutes | 25.2 °C | 30.9 °C |
+| 180 minutes | 25.0 °C | 52.5 °C |
+
+The model learned the shape of the curve, not the rule behind it. It does not know that a motor cannot
+heat itself up, and **it gives no warning** when it is wrong. Being right at 90 minutes was luck.
+
+Adding the cooling equation to the loss can help, because the rule can also be checked at times where
+there is no data.
+
+### Why does this matter for maintenance?
+
+A model trained only on normal operation may be wrong during a fault, which is when it is needed most.
+Always check that a new reading is inside the range the model was trained on.
+
 ## Remember
 
 - PhysicsNeMo **uses** PyTorch. It does not replace it.
 - The training loop, optimiser and GPU code in Task 02 are all PyTorch.
 - The physics comes from the **loss, the data or the design**, not from the library's name.
+- A low training loss is not proof of a good model. Check the error on **unseen data**.
+- Trust a model only **inside the range** it was trained on.
