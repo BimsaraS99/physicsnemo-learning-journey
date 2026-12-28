@@ -13,6 +13,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 00 Introduction | [Physics-informed training](task-00-introduction/physics-informed-training.md) | How an equation is used to train a model |
 | 01 Git setup | [Git](task-01-git-setup/git.md) | Everyday commands, undo, new repo |
 | 02 First model | [First model](task-02-first-model/first-model.md) | What the training script does, PyTorch compared with PhysicsNeMo, when to trust a model |
+| 03 Python basics | [Python basics](task-03-python-basics/python-basics.md) | Types, lists, dictionaries, loops, functions |
 
 ## By question
 
@@ -48,6 +49,15 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [Why not use a simple neural network?](task-00-introduction/physicsnemo-overview.md#11-why-not-use-a-simple-neural-network)
 - [What is the difference between a PyTorch network and a PhysicsNeMo model?](task-02-first-model/first-model.md#3-what-is-the-difference-between-a-pytorch-network-and-a-physicsnemo-model)
 - [Which method should I use?](task-00-introduction/physicsnemo-overview.md#which-method-should-i-use)
+
+### Python
+
+- [What is a variable?](task-03-python-basics/python-basics.md#1-what-is-a-variable)
+- [Why is a number from a file text?](task-03-python-basics/python-basics.md#2-why-is-a-number-from-a-file-text)
+- [What is the difference between a list and a dictionary?](task-03-python-basics/python-basics.md#3-what-is-the-difference-between-a-list-and-a-dictionary)
+- [How do if and for work?](task-03-python-basics/python-basics.md#4-how-do-if-and-for-work)
+- [What is a function?](task-03-python-basics/python-basics.md#5-what-is-a-function)
+- [How do I find the biggest value?](task-03-python-basics/python-basics.md#6-how-do-i-find-the-biggest-value)
 
 ### Git
 
