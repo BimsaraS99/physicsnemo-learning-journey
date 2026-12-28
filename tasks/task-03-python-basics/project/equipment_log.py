@@ -32,6 +32,7 @@ def highest_by_machine(readings):
     for row in readings:
         machine = row["machine"]
         temperature = row["temperature"]
+
         if machine not in highest or temperature > highest[machine]:
             highest[machine] = temperature
     return highest

@@ -14,6 +14,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 01 Git setup | [Git](task-01-git-setup/git.md) | Everyday commands, undo, new repo |
 | 02 First model | [First model](task-02-first-model/first-model.md) | What the training script does, PyTorch compared with PhysicsNeMo, when to trust a model |
 | 03 Python basics | [Python basics](task-03-python-basics/python-basics.md) | Types, lists, dictionaries, loops, functions |
+| 04 NumPy | [NumPy](task-04-numpy/numpy.md) | Common commands, missing values, shape and axis |
 
 ## By question
 
@@ -59,6 +60,10 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [What is a function?](task-03-python-basics/python-basics.md#5-what-is-a-function)
 - [How do I find the biggest value?](task-03-python-basics/python-basics.md#6-how-do-i-find-the-biggest-value)
 - [Is the equipment log AI, or a rule-based system?](task-03-python-basics/python-basics.md#7-is-the-equipment-log-ai-or-a-rule-based-system)
+- [Which NumPy command do I need?](task-04-numpy/numpy.md#common-commands)
+- [What does vectorised mean?](task-04-numpy/numpy.md#what-does-vectorised-mean)
+- [What is nan?](task-04-numpy/numpy.md#what-is-nan)
+- [What do shape and axis mean?](task-04-numpy/numpy.md#what-do-shape-and-axis-mean)
 
 ### Git
 
