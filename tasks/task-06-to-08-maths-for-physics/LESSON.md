@@ -50,6 +50,8 @@ next T = T + slope x step
 Repeat this and you have a simulation. It is called **Euler's method**. It assumes the slope stays the
 same during each step, so **smaller steps are more accurate** but need more calculations.
 
+![Simulated and exact cooling for four step sizes](results/explained/1_step_size.png)
+
 ### 4. The physics error
 
 Move everything in the equation to one side:
@@ -64,6 +66,11 @@ physics error = dT/dt + k (T - T_air)
 You do not need the correct answer to calculate it. You only need the curve and the equation.
 **This is the main idea of a physics-informed neural network:** training pushes this error towards 0.
 Its other name is the **residual**.
+
+![Cooling speed of each curve compared with the rule](results/explained/2_physics_error.png)
+
+The red area is the physics error. The exact curve has none. A straight line cools too slowly at first and too
+fast at the end.
 
 ### 5. When something changes in two directions
 

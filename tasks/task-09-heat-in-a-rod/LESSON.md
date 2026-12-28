@@ -9,6 +9,16 @@ The maths comes from [Tasks 06 to 08](../task-06-to-08-maths-for-physics/LESSON.
 
 ## Part 1: Theory
 
+### The problem
+
+![A steel rod that is hot in the middle, and its temperature along the length](figures/1_the_problem.png)
+
+A 10 cm steel rod is 90 °C in the middle, and both ends are held at 25 °C. Heat flows from the hot middle to
+the cool ends. **The question is: what is the temperature at every point, 30, 60 or 120 seconds later?**
+
+The white dots are the points where the computer calculates the temperature. The picture shows 11 dots, and the
+project uses 21.
+
 ### 1. Heat moves from hot to cold
 
 Split the rod into points. Each point exchanges heat only with its neighbours:
@@ -20,6 +30,10 @@ Split the rod into points. Each point exchanges heat only with its neighbours:
 | 60 | 65 | 70 | No change, because it is exactly at their average |
 
 **A point moves towards the average of its neighbours.** That is the whole idea of heat conduction.
+
+![A middle point heats up, cools down or stays the same, depending on its neighbours](figures/2_neighbours.png)
+
+The dashed line is the average of the two neighbours. The arrow shows which way the middle point moves.
 
 ### 2. The same idea as an equation
 
@@ -59,6 +73,11 @@ next T = T + α x bend x dt
 ```
 
 Replacing slopes with differences between points is called the **finite difference method**.
+
+![One time step uses the left, middle and right points to find the new middle](figures/3_one_step.png)
+
+Only three temperatures are needed to find the next one. The program does this for every point, then repeats it
+for every time step.
 
 ### 5. What we must know before starting
 

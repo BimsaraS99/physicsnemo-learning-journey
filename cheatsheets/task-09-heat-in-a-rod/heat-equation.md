@@ -12,6 +12,8 @@ How heat moves through a solid, and how to simulate it. Used in the
 **Each point moves towards the average temperature of its neighbours.** The bigger the difference, the faster it
 changes. `α` is how fast heat spreads in the material.
 
+![A middle point heats up, cools down or stays the same, depending on its neighbours](../../tasks/task-09-heat-in-a-rod/figures/2_neighbours.png)
+
 ## 2. How is it different from the motor cooling equation?
 
 | | Motor cooling (Tasks 06 to 08) | Heat equation (Task 09) |
