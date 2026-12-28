@@ -58,6 +58,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [How do if and for work?](task-03-python-basics/python-basics.md#4-how-do-if-and-for-work)
 - [What is a function?](task-03-python-basics/python-basics.md#5-what-is-a-function)
 - [How do I find the biggest value?](task-03-python-basics/python-basics.md#6-how-do-i-find-the-biggest-value)
+- [Is the equipment log AI, or a rule-based system?](task-03-python-basics/python-basics.md#7-is-the-equipment-log-ai-or-a-rule-based-system)
 
 ### Git
 

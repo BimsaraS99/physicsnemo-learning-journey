@@ -93,3 +93,19 @@ for value in readings:
         biggest = value
 print(biggest)                  # 5.0
 ```
+
+## 7. Is the equipment log AI, or a rule-based system?
+
+**It is rule-based.** A person wrote the rule "above the limit means alarm", and nothing is learned from data.
+
+| | Rule-based (Task 03) | Data-driven AI (Task 02) | Physics-informed AI (later) |
+|---|---|---|---|
+| Knowledge comes from | A person | Examples | A physics equation, often with some data |
+| Strength | Simple, easy to explain | Finds patterns that are hard to write as rules | Can work with less data |
+| Weakness | Knows only its rules | Can be wrong outside its training range | Harder to build, needs the right equation |
+
+The two can work together. A model predicts the expected temperature, and a rule decides what to do:
+
+```text
+Model predicts 75 °C  ->  sensor reads 88 °C  ->  rule: more than 10 °C apart, create a work order
+```
