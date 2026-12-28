@@ -24,7 +24,8 @@ before the equipment fails.
 | 02 | [Environment and first PhysicsNeMo model](tasks/task-02-first-model/LESSON.md) | Done |
 | 03 | [Python basics: equipment log](tasks/task-03-python-basics/LESSON.md) | Done |
 | 04 | [NumPy: a day of motor data](tasks/task-04-numpy/LESSON.md) | Done |
-| 05 | [Matplotlib: plots and temperature maps](tasks/task-05-matplotlib/LESSON.md) | Next |
+| 05 | [Matplotlib: plots and temperature maps](tasks/task-05-matplotlib/LESSON.md) | Done |
+| 06 | [Maths behind physics-informed models](tasks/task-06-maths-for-physics/LESSON.md) (covers 06 to 08) | Next |
 
 The full path has 38 tasks: see the [course plan](COURSE_PLAN.md).
 

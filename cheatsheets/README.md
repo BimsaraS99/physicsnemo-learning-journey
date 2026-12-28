@@ -16,6 +16,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 03 Python basics | [Python basics](task-03-python-basics/python-basics.md) | Types, lists, dictionaries, loops, functions |
 | 04 NumPy | [NumPy](task-04-numpy/numpy.md) | Common commands, missing values, shape and axis |
 | 05 Matplotlib | [Plotting](task-05-matplotlib/plotting.md) | Line plots, temperature maps, showing model errors |
+| 06 Maths | [Maths for physics](task-06-maths-for-physics/maths.md) | Slopes, equations, solving in steps, physics error |
 
 ## By question
 
@@ -65,6 +66,14 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [What does vectorised mean?](task-04-numpy/numpy.md#what-does-vectorised-mean)
 - [What is nan?](task-04-numpy/numpy.md#what-is-nan)
 - [What do shape and axis mean?](task-04-numpy/numpy.md#what-do-shape-and-axis-mean)
+
+### Maths
+
+- [What is a derivative?](task-06-maths-for-physics/maths.md#1-what-is-a-derivative)
+- [How do I read a differential equation?](task-06-maths-for-physics/maths.md#2-how-do-i-read-a-differential-equation)
+- [How does a computer solve it?](task-06-maths-for-physics/maths.md#3-how-does-a-computer-solve-it)
+- [What is the physics error?](task-06-maths-for-physics/maths.md#4-what-is-the-physics-error)
+- [What do ODE, PDE and boundary condition mean?](task-06-maths-for-physics/maths.md#5-what-do-the-other-words-mean)
 
 ### Plotting
 

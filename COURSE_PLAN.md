@@ -48,6 +48,18 @@ Do not skip the notes. They are what you will come back to later.
 | 9 | Advanced topics | 30-32 |
 | 10 | Final project: equipment digital twin | 33-37 |
 
+## Shorter path
+
+Changed on 2026-12-28, to reach physics-informed models sooner. The task numbers below stay the same.
+
+1. **Task 06:** one maths task that covers Tasks 06, 07 and 08.
+2. **Task 09:** simulate heat in a metal rod.
+3. **Task 13:** one PyTorch task that covers Tasks 13 and 14.
+4. **Task 17:** the first physics-informed model, on motor cooling.
+5. **Tasks 18, 21 and 22:** the same ideas with PhysicsNeMo's own tools.
+
+The other tasks (2D heat, vibration, fluids and the rest of PyTorch) come later, when a project needs them.
+
 ## Phase 0: Introduction, setup and Git
 
 | Task | Learn | Project | Done when |
