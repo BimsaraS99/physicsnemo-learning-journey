@@ -73,6 +73,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [How do I read a differential equation?](task-06-maths-for-physics/maths.md#2-how-do-i-read-a-differential-equation)
 - [How does a computer solve it?](task-06-maths-for-physics/maths.md#3-how-does-a-computer-solve-it)
 - [What is the physics error?](task-06-maths-for-physics/maths.md#4-what-is-the-physics-error)
+- [What does the physics error look like? (figures)](../tasks/task-06-maths-for-physics/results/explained/README.md)
 - [What do ODE, PDE and boundary condition mean?](task-06-maths-for-physics/maths.md#5-what-do-the-other-words-mean)
 
 ### Plotting
