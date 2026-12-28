@@ -52,11 +52,13 @@ Do not skip the notes. They are what you will come back to later.
 
 Changed on 2026-12-28, to reach physics-informed models sooner. The task numbers below stay the same.
 
-1. **Task 06:** one maths task that covers Tasks 06, 07 and 08.
+1. **Tasks 06 to 08:** one maths task, in the folder `task-06-to-08-maths-for-physics`.
 2. **Task 09:** simulate heat in a metal rod.
-3. **Task 13:** one PyTorch task that covers Tasks 13 and 14.
+3. **Tasks 13 and 14:** one PyTorch task.
 4. **Task 17:** the first physics-informed model, on motor cooling.
 5. **Tasks 18, 21 and 22:** the same ideas with PhysicsNeMo's own tools.
+
+When one folder covers several tasks, its name shows them, such as `task-06-to-08-...`.
 
 The other tasks (2D heat, vibration, fluids and the rest of PyTorch) come later, when a project needs them.
 
@@ -109,7 +111,7 @@ not a black box later.
 
 | Task | Learn | Project | Done when |
 |---|---|---|---|
-| 17 | PINN idea, residual loss, collocation points | Solve the cooling ODE with a PINN | It matches your Task 08 solution |
+| 17 | PINN idea, residual loss, collocation points | Solve the cooling ODE with a PINN | It matches your solution from Tasks 06 to 08 |
 | 18 | PINNs for PDEs, boundary loss | Solve the 1D heat equation with a PINN | It is compared with your Task 09 solver |
 | 19 | Why PINNs fail: loss weights, scaling, sampling | Break a PINN on purpose, then repair it | A table shows what helped and what did not |
 | 20 | Inverse problems: finding unknown values | Estimate thermal diffusivity from noisy sensors | The true value is recovered within a stated error |

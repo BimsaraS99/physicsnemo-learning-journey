@@ -1,4 +1,4 @@
-# Task 06 results explained
+# Tasks 06 to 08 results explained
 
 A motor cools from 90 °C in 25 °C air, with a cooling rate `k` of 0.05 per minute. The output of
 [`cooling_maths.py`](../../project/cooling_maths.py) was:

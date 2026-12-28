@@ -1,7 +1,7 @@
 # Maths for physics cheat sheet
 
 The maths behind physics-informed models. Used in the
-[Task 06 lesson](../../tasks/task-06-maths-for-physics/LESSON.md).
+[Tasks 06 to 08 lesson](../../tasks/task-06-to-08-maths-for-physics/LESSON.md).
 
 ## 1. What is a derivative?
 
@@ -46,7 +46,7 @@ to make it small. It is also called the **residual**.
 **The physics error alone is not enough.** A motor that stays at air temperature also has an error of 0. The
 starting value is needed to choose the right curve.
 
-See it in figures: [Task 06 results explained](../../tasks/task-06-maths-for-physics/results/explained/README.md).
+See it in figures: [Tasks 06 to 08 results explained](../../tasks/task-06-to-08-maths-for-physics/results/explained/README.md).
 
 See also [Physics-informed training](../task-00-introduction/physics-informed-training.md).
 

@@ -16,7 +16,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 03 Python basics | [Python basics](task-03-python-basics/python-basics.md) | Types, lists, dictionaries, loops, functions |
 | 04 NumPy | [NumPy](task-04-numpy/numpy.md) | Common commands, missing values, shape and axis |
 | 05 Matplotlib | [Plotting](task-05-matplotlib/plotting.md) | Line plots, temperature maps, showing model errors |
-| 06 Maths | [Maths for physics](task-06-maths-for-physics/maths.md) | Slopes, equations, solving in steps, physics error |
+| 06 to 08 Maths | [Maths for physics](task-06-to-08-maths-for-physics/maths.md) | Slopes, equations, solving in steps, physics error |
 | 09 Heat in a rod | [Heat equation](task-09-heat-in-a-rod/heat-equation.md) | Heat conduction, simulation, stability |
 
 ## By question
@@ -70,12 +70,12 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 
 ### Maths
 
-- [What is a derivative?](task-06-maths-for-physics/maths.md#1-what-is-a-derivative)
-- [How do I read a differential equation?](task-06-maths-for-physics/maths.md#2-how-do-i-read-a-differential-equation)
-- [How does a computer solve it?](task-06-maths-for-physics/maths.md#3-how-does-a-computer-solve-it)
-- [What is the physics error?](task-06-maths-for-physics/maths.md#4-what-is-the-physics-error)
-- [What does the physics error look like? (figures)](../tasks/task-06-maths-for-physics/results/explained/README.md)
-- [What do ODE, PDE and boundary condition mean?](task-06-maths-for-physics/maths.md#5-what-do-the-other-words-mean)
+- [What is a derivative?](task-06-to-08-maths-for-physics/maths.md#1-what-is-a-derivative)
+- [How do I read a differential equation?](task-06-to-08-maths-for-physics/maths.md#2-how-do-i-read-a-differential-equation)
+- [How does a computer solve it?](task-06-to-08-maths-for-physics/maths.md#3-how-does-a-computer-solve-it)
+- [What is the physics error?](task-06-to-08-maths-for-physics/maths.md#4-what-is-the-physics-error)
+- [What does the physics error look like? (figures)](../tasks/task-06-to-08-maths-for-physics/results/explained/README.md)
+- [What do ODE, PDE and boundary condition mean?](task-06-to-08-maths-for-physics/maths.md#5-what-do-the-other-words-mean)
 
 ### Simulation
 

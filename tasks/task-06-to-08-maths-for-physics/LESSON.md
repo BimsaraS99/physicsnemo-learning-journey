@@ -1,9 +1,9 @@
-# Task 06: The maths behind physics-informed models
+# Tasks 06 to 08: The maths behind physics-informed models
 
 **Goal:** understand what `dT/dt = -k (T - T_air)` means, solve it step by step, and calculate the
 **physics error** that a physics-informed model uses for training.
 
-This task combines Tasks 06, 07 and 08 of the [course plan](../../COURSE_PLAN.md).
+One lesson that covers Tasks 06, 07 and 08 of the [course plan](../../COURSE_PLAN.md).
 
 ## Part 1: Theory
 
@@ -171,7 +171,7 @@ source ~/venvs/physicsnemo/bin/activate
 ```
 
 ```bash
-python tasks/task-06-maths-for-physics/project/cooling_maths.py
+python tasks/task-06-to-08-maths-for-physics/project/cooling_maths.py
 ```
 
 <details>

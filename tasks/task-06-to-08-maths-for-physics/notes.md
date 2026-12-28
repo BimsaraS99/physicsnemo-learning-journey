@@ -1,4 +1,4 @@
-# Task 06 notes: the maths behind physics-informed models
+# Tasks 06 to 08 notes: the maths behind physics-informed models
 
 ## The cooling equation in one sentence
 

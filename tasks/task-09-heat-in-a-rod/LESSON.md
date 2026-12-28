@@ -2,10 +2,10 @@
 
 **Goal:** simulate how heat moves along a steel rod, and check the result against an exact solution.
 
-In Task 06 the whole motor had **one** temperature. In a real machine, one end of a shaft can be hot while the
+In Tasks 06 to 08 the whole motor had **one** temperature. In a real machine, one end of a shaft can be hot while the
 other end is cool. Now the temperature depends on **time and position**.
 
-This follows Task 06, which already covered Tasks 07 and 08. See the [course plan](../../COURSE_PLAN.md#shorter-path).
+The maths comes from [Tasks 06 to 08](../task-06-to-08-maths-for-physics/LESSON.md). See the [course plan](../../COURSE_PLAN.md#shorter-path).
 
 ## Part 1: Theory
 
@@ -52,7 +52,7 @@ bend = (left - 2 x middle + right) / dx²
 
 ### 4. One step in time
 
-This is the same step as in Task 06, done for every point:
+This is the same step as in Tasks 06 to 08, done for every point:
 
 ```text
 next T = T + α x bend x dt
@@ -69,7 +69,7 @@ Replacing slopes with differences between points is called the **finite differen
 
 ### 6. The step must not be too big
 
-In Task 06, a step that was too big gave impossible answers. Here there is an exact limit:
+In Tasks 06 to 08, a step that was too big gave impossible answers. Here there is an exact limit:
 
 ```text
 dt must not be more than dx² / (2 α)

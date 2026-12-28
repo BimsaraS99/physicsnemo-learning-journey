@@ -14,7 +14,7 @@ changes. `α` is how fast heat spreads in the material.
 
 ## 2. How is it different from the motor cooling equation?
 
-| | Motor cooling (Task 06) | Heat equation (Task 09) |
+| | Motor cooling (Tasks 06 to 08) | Heat equation (Task 09) |
 |---|---|---|
 | Temperature | One value for the whole motor | A value at every position |
 | Depends on | Time | Time and position |
