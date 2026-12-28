@@ -15,6 +15,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 02 First model | [First model](task-02-first-model/first-model.md) | What the training script does, PyTorch compared with PhysicsNeMo, when to trust a model |
 | 03 Python basics | [Python basics](task-03-python-basics/python-basics.md) | Types, lists, dictionaries, loops, functions |
 | 04 NumPy | [NumPy](task-04-numpy/numpy.md) | Common commands, missing values, shape and axis |
+| 05 Matplotlib | [Plotting](task-05-matplotlib/plotting.md) | Line plots, temperature maps, showing model errors |
 
 ## By question
 
@@ -64,6 +65,13 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [What does vectorised mean?](task-04-numpy/numpy.md#what-does-vectorised-mean)
 - [What is nan?](task-04-numpy/numpy.md#what-is-nan)
 - [What do shape and axis mean?](task-04-numpy/numpy.md#what-do-shape-and-axis-mean)
+
+### Plotting
+
+- [Which plotting command do I need?](task-05-matplotlib/plotting.md#common-commands)
+- [How do I show whether a physics model is good?](task-05-matplotlib/plotting.md#how-do-i-show-whether-a-physics-model-is-good)
+- [Which colours should I use?](task-05-matplotlib/plotting.md#which-colours-should-i-use)
+- [Why is my map upside down?](task-05-matplotlib/plotting.md#why-is-my-map-upside-down)
 
 ### Git
 

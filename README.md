@@ -23,7 +23,8 @@ before the equipment fails.
 | 01 | [Git basics](tasks/task-01-git-setup/LESSON.md) | Done |
 | 02 | [Environment and first PhysicsNeMo model](tasks/task-02-first-model/LESSON.md) | Done |
 | 03 | [Python basics: equipment log](tasks/task-03-python-basics/LESSON.md) | Done |
-| 04 | [NumPy: a day of motor data](tasks/task-04-numpy/LESSON.md) | Next |
+| 04 | [NumPy: a day of motor data](tasks/task-04-numpy/LESSON.md) | Done |
+| 05 | [Matplotlib: plots and temperature maps](tasks/task-05-matplotlib/LESSON.md) | Next |
 
 The full path has 38 tasks: see the [course plan](COURSE_PLAN.md).
 
