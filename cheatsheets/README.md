@@ -17,6 +17,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 04 NumPy | [NumPy](task-04-numpy/numpy.md) | Common commands, missing values, shape and axis |
 | 05 Matplotlib | [Plotting](task-05-matplotlib/plotting.md) | Line plots, temperature maps, showing model errors |
 | 06 Maths | [Maths for physics](task-06-maths-for-physics/maths.md) | Slopes, equations, solving in steps, physics error |
+| 09 Heat in a rod | [Heat equation](task-09-heat-in-a-rod/heat-equation.md) | Heat conduction, simulation, stability |
 
 ## By question
 
@@ -75,6 +76,14 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [What is the physics error?](task-06-maths-for-physics/maths.md#4-what-is-the-physics-error)
 - [What does the physics error look like? (figures)](../tasks/task-06-maths-for-physics/results/explained/README.md)
 - [What do ODE, PDE and boundary condition mean?](task-06-maths-for-physics/maths.md#5-what-do-the-other-words-mean)
+
+### Simulation
+
+- [What does the heat equation say?](task-09-heat-in-a-rod/heat-equation.md#1-what-does-the-heat-equation-say)
+- [How is it different from the motor cooling equation?](task-09-heat-in-a-rod/heat-equation.md#2-how-is-it-different-from-the-motor-cooling-equation)
+- [How do I simulate heat?](task-09-heat-in-a-rod/heat-equation.md#3-how-do-i-simulate-it)
+- [Why did my simulation explode?](task-09-heat-in-a-rod/heat-equation.md#4-why-did-my-simulation-explode)
+- [What are initial and boundary conditions?](task-09-heat-in-a-rod/heat-equation.md#5-initial-and-boundary-conditions)
 
 ### Plotting
 

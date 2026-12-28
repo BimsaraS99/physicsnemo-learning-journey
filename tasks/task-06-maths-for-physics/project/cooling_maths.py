@@ -33,7 +33,6 @@ def simulate(step):
     T = np.zeros(len(t))
     T[0] = T_START
     for i in range(len(t) - 1):
-        # TODO 2: next temperature = temperature now + slope now x step
         T[i + 1] = T[i] + rule(T[i]) * step
     return t, T
 
@@ -41,7 +40,6 @@ def simulate(step):
 def physics_error(T, t):
     """How much a curve breaks the cooling equation. 0 means it obeys."""
     slope = np.gradient(T, t, edge_order=2)
-    # TODO 3: return the slope of the curve minus the slope the rule asks for
     return slope - rule(T)
 
 
