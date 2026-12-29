@@ -26,9 +26,10 @@ before the equipment fails.
 | 04 | [NumPy: a day of motor data](tasks/task-04-numpy/LESSON.md) | Done |
 | 05 | [Matplotlib: plots and temperature maps](tasks/task-05-matplotlib/LESSON.md) | Done |
 | 06 to 08 | [Maths behind physics-informed models](tasks/task-06-to-08-maths-for-physics/LESSON.md) | Done |
-| 09 | [Simulate heat in a metal rod](tasks/task-09-heat-in-a-rod/LESSON.md) | Next |
+| 09 | [Simulate heat in a metal rod](tasks/task-09-heat-in-a-rod/LESSON.md) | Done |
+| 13 and 14 | [Learning from data with PyTorch](tasks/task-13-to-14-pytorch/LESSON.md) | Next |
 
-The full path has 38 tasks: see the [course plan](COURSE_PLAN.md).
+The full path has 38 tasks. Tasks 10 to 12 come later: see the [shorter path](COURSE_PLAN.md#shorter-path) in the course plan.
 
 ## Cheat sheets
 

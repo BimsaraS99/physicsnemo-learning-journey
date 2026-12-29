@@ -54,7 +54,7 @@ Changed on 2026-12-28, to reach physics-informed models sooner. The task numbers
 
 1. **Tasks 06 to 08:** one maths task, in the folder `task-06-to-08-maths-for-physics`.
 2. **Task 09:** simulate heat in a metal rod.
-3. **Tasks 13 and 14:** one PyTorch task.
+3. **Tasks 13 and 14:** one PyTorch task, in the folder `task-13-to-14-pytorch`.
 4. **Task 17:** the first physics-informed model, on motor cooling.
 5. **Tasks 18, 21 and 22:** the same ideas with PhysicsNeMo's own tools.
 

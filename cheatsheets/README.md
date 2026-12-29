@@ -18,6 +18,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 05 Matplotlib | [Plotting](task-05-matplotlib/plotting.md) | Line plots, temperature maps, showing model errors |
 | 06 to 08 Maths | [Maths for physics](task-06-to-08-maths-for-physics/maths.md) | Slopes, equations, solving in steps, physics error |
 | 09 Heat in a rod | [Heat equation](task-09-heat-in-a-rod/heat-equation.md) | Heat conduction, simulation, stability |
+| 13 and 14 PyTorch | [PyTorch](task-13-to-14-pytorch/pytorch.md) | Tensors, slopes, gradient descent, training lines |
 
 ## By question
 
@@ -84,6 +85,20 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [How do I simulate heat?](task-09-heat-in-a-rod/heat-equation.md#3-how-do-i-simulate-it)
 - [Why did my simulation explode?](task-09-heat-in-a-rod/heat-equation.md#4-why-did-my-simulation-explode)
 - [What are initial and boundary conditions?](task-09-heat-in-a-rod/heat-equation.md#5-initial-and-boundary-conditions)
+- [Is the rod being heated during the simulation?](task-09-heat-in-a-rod/heat-equation.md#6-is-the-rod-being-heated-during-the-simulation)
+- [Is each point calculated separately?](task-09-heat-in-a-rod/heat-equation.md#7-is-each-point-calculated-separately)
+- [How do I read the heatmap?](task-09-heat-in-a-rod/heat-equation.md#8-how-do-i-read-the-heatmap)
+- [Where do the exact values come from?](task-09-heat-in-a-rod/heat-equation.md#9-where-do-the-exact-values-come-from)
+- [What do the rod results mean? (figures)](../tasks/task-09-heat-in-a-rod/results/explained/README.md)
+
+### PyTorch
+
+- [What is a tensor?](task-13-to-14-pytorch/pytorch.md#1-what-is-a-tensor)
+- [What is autograd?](task-13-to-14-pytorch/pytorch.md#2-what-is-autograd)
+- [What is gradient descent?](task-13-to-14-pytorch/pytorch.md#3-what-is-gradient-descent)
+- [What are the three training lines?](task-13-to-14-pytorch/pytorch.md#4-what-are-the-three-training-lines)
+- [Why does a network need an activation function?](task-13-to-14-pytorch/pytorch.md#5-why-does-a-network-need-an-activation-function)
+- [How do I get dT/dt from a network?](task-13-to-14-pytorch/pytorch.md#6-how-do-i-get-dtdt-from-a-network)
 
 ### Plotting
 
