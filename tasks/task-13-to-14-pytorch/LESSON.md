@@ -93,118 +93,30 @@ network will be trained to make it small.
 
 ## Part 2: Project
 
-Create `project/learn_cooling.py`. It runs, but four parts are missing:
+From this task on, the projects are **notebooks**. Code runs one cell at a time, and the plots appear under the
+code. New to notebooks in VS Code? See the [notebook cheat sheet](../../cheatsheets/task-13-to-14-pytorch/notebooks.md).
 
-```python
-"""Learn motor cooling from measurements: first one number, then a neural network."""
+1. Open [`project/learn_cooling.ipynb`](project/learn_cooling.ipynb).
+2. Click **Select Kernel** at the top right, then choose **PhysicsNeMo**.
+3. Click **Run All**. It works, but the answers are wrong, because four parts are missing.
+4. Complete the TODOs in order, and run the cell after each one:
 
-from pathlib import Path
+| TODO | Part | What to write |
+|---|---|---|
+| 1 | A | The loss: the mean of the squared errors |
+| 2 | A | Move `k` downhill |
+| 3 | B | The three training lines |
+| 4 | C | The slope of the network's curve |
 
-import matplotlib
-
-matplotlib.use("Agg")  # save plots to files, no window needed
-import matplotlib.pyplot as plt
-import torch
-
-T_AIR, T_START, TRUE_K = 25.0, 90.0, 0.05
-K_STEP = 1e-6  # learning rate for k
-NOISE = 1.5  # sensor error, deg C
-STEPS = 3000  # training steps for the network
-
-RESULTS = Path(__file__).resolve().parent.parent / "results"
-RESULTS.mkdir(exist_ok=True)
-torch.manual_seed(0)  # same random numbers every run
-
-
-def cooling(t, k):
-    return T_AIR + (T_START - T_AIR) * torch.exp(-k * t)
-
-
-# 13 measurements, one every 5 minutes, with some sensor error
-t_data = torch.linspace(0, 60, 13).reshape(-1, 1)
-T_data = cooling(t_data, TRUE_K) + NOISE * torch.randn(13, 1)
-
-# Part A: we know the equation, but not k
-k = torch.tensor(0.02, requires_grad=True)  # a first guess
-for step in range(30):
-    prediction = cooling(t_data, k)
-    # TODO 1: mean of (prediction - T_data) squared
-    loss = 0.0 * prediction.mean()
-    loss.backward()  # PyTorch calculates the slope and puts it in k.grad
-    with torch.no_grad():
-        # TODO 2: move k downhill: subtract K_STEP x k.grad from k
-        k -= 0.0
-        k.grad.zero_()  # clear the slope before the next step
-print(f"Part A: learned k = {k.item():.4f}, true k = {TRUE_K}")
-
-# Part B: a neural network that does not know the equation
-net = torch.nn.Sequential(
-    torch.nn.Linear(1, 32),
-    torch.nn.Tanh(),
-    torch.nn.Linear(32, 32),
-    torch.nn.Tanh(),
-    torch.nn.Linear(32, 1),
-)
-
-
-def model(t):
-    return T_AIR + (T_START - T_AIR) * net(t / 60)  # keep the network's numbers small
-
-
-optimiser = torch.optim.Adam(net.parameters(), lr=0.001)
-for step in range(STEPS):
-    loss = torch.mean((model(t_data) - T_data) ** 2)
-    # TODO 3: three lines: clear the old slopes, calculate the new ones, update the weights
-
-print(f"Part B: loss on the measurements = {loss.item():.2f}")
-
-# Part C: how fast does the network say the motor is cooling?
-t = torch.linspace(0, 60, 241).reshape(-1, 1).requires_grad_()
-T = model(t)
-# TODO 4: slope of T with respect to t, using torch.autograd.grad
-slope = torch.zeros_like(T)
-rule = -TRUE_K * (T - T_AIR)
-physics_loss = torch.mean((slope - rule) ** 2)
-worst = (T - cooling(t, TRUE_K)).abs().max()
-print(f"Part C: worst error = {worst.item():.2f} deg C, physics loss = {physics_loss.item():.4f}")
-
-# Plot the predictions, and the cooling speeds
-t, T, slope, rule = (v.detach().numpy() for v in (t, T, slope, rule))
-fig, (a, b) = plt.subplots(1, 2, figsize=(11, 4.2), layout="constrained")
-a.plot(t, cooling(torch.tensor(t), TRUE_K), color="#191919", linestyle=":", linewidth=2, label="Truth")
-a.plot(t, cooling(torch.tensor(t), k.detach()), color="#257de0", linewidth=2, label="Part A: equation with learned k")
-a.plot(t, T, color="#f47230", linewidth=2, label="Part B: neural network")
-a.plot(t_data, T_data, "o", color="#191919", label="Measurements")
-a.set(xlabel="Time (minutes)", ylabel="Temperature (°C)", title="Learned from 13 measurements")
-a.legend()
-b.plot(t, slope, color="#f47230", linewidth=2, label="Slope of the network")
-b.plot(t, rule, "--", color="#257de0", linewidth=2, label="Slope the cooling rule asks for")
-b.set(xlabel="Time (minutes)", ylabel="Change (°C per minute)", title="Does the network follow the physics?")
-b.legend()
-for ax in (a, b):
-    ax.grid(alpha=0.25)
-fig.savefig(RESULTS / "learn_cooling.png", dpi=150)
-```
-
-Run it from the main repo folder in Ubuntu:
-
-```bash
-source ~/venvs/physicsnemo/bin/activate
-```
-
-```bash
-python tasks/task-13-to-14-pytorch/project/learn_cooling.py
-```
-
-It takes about 10 seconds and does not need the GPU. The plot is saved in `results/learn_cooling.png`.
+It takes a few seconds and does not need the GPU.
 
 <details>
 <summary>Expected output (open this after you try)</summary>
 
 ```text
-Part A: learned k = 0.0519, true k = 0.05
-Part B: loss on the measurements = 1.20
-Part C: worst error = 2.36 deg C, physics loss = 0.0405
+Learned k = 0.0519, true k = 0.05
+Loss on the measurements = 1.21
+Worst error = 2.33 deg C, physics loss = 0.0404
 ```
 
 The last digits may differ a little on another computer.
@@ -244,7 +156,7 @@ slope = torch.autograd.grad(T.sum(), t)[0]
 
 ## Part 3: Experiments
 
-Guess first, change one thing, run it, then put it back.
+Guess first, change one setting in the first code cell, click **Restart** and **Run All**, then put it back.
 
 | # | Change | Question |
 |---|---|---|
@@ -280,7 +192,8 @@ Write `notes.md` with:
 | Problem | Fix |
 |---|---|
 | `k` stays at 0.0200 | TODO 1 or TODO 2 is not finished |
-| Part B loss is above 1000 | TODO 3 is not finished |
+| Part B loss is above 700 | TODO 3 is not finished |
 | The orange line in the right plot is flat at 0 | TODO 4 is not finished |
 | `IndentationError` | The TODO 3 lines need 4 spaces, inside the `for` loop |
-| `python` not found | Activate the environment |
+| **PhysicsNeMo** is not in the kernel list | Follow the [setup steps](../../cheatsheets/task-13-to-14-pytorch/notebooks.md#2-how-do-i-set-it-up-in-wsl), then reload VS Code |
+| A strange result after many changes | Click **Restart**, then **Run All** |

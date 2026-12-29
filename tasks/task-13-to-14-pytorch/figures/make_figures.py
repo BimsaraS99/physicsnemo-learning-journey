@@ -56,6 +56,7 @@ fig.savefig(FOLDER / "1_gradient_descent.png", dpi=150)
 plt.close(fig)
 
 # Figure 2: a network before, during and after training
+torch.manual_seed(0)
 net = torch.nn.Sequential(
     torch.nn.Linear(1, 32), torch.nn.Tanh(), torch.nn.Linear(32, 32), torch.nn.Tanh(), torch.nn.Linear(32, 1)
 )

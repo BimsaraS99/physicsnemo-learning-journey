@@ -19,6 +19,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 06 to 08 Maths | [Maths for physics](task-06-to-08-maths-for-physics/maths.md) | Slopes, equations, solving in steps, physics error |
 | 09 Heat in a rod | [Heat equation](task-09-heat-in-a-rod/heat-equation.md) | Heat conduction, simulation, stability |
 | 13 and 14 PyTorch | [PyTorch](task-13-to-14-pytorch/pytorch.md) | Tensors, slopes, gradient descent, training lines |
+| 13 and 14 PyTorch | [Notebooks](task-13-to-14-pytorch/notebooks.md) | Set up and run `.ipynb` files in VS Code with WSL |
 
 ## By question
 
@@ -99,6 +100,14 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [What are the three training lines?](task-13-to-14-pytorch/pytorch.md#4-what-are-the-three-training-lines)
 - [Why does a network need an activation function?](task-13-to-14-pytorch/pytorch.md#5-why-does-a-network-need-an-activation-function)
 - [How do I get dT/dt from a network?](task-13-to-14-pytorch/pytorch.md#6-how-do-i-get-dtdt-from-a-network)
+
+### Notebooks
+
+- [What is the difference between .py and .ipynb?](task-13-to-14-pytorch/notebooks.md#1-what-is-the-difference-between-py-and-ipynb)
+- [How do I set up notebooks in WSL?](task-13-to-14-pytorch/notebooks.md#2-how-do-i-set-it-up-in-wsl)
+- [How do I run a notebook?](task-13-to-14-pytorch/notebooks.md#3-how-do-i-run-one)
+- [Why does my notebook give a strange result?](task-13-to-14-pytorch/notebooks.md#4-why-does-my-notebook-give-a-strange-result)
+- [How do I know the kernel is correct?](task-13-to-14-pytorch/notebooks.md#5-how-do-i-know-the-kernel-is-correct)
 
 ### Plotting
 
