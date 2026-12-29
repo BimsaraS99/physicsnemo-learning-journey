@@ -97,7 +97,7 @@ From this task on, the projects are **notebooks**. Code runs one cell at a time,
 code. New to notebooks in VS Code? See the [notebook cheat sheet](../../cheatsheets/task-13-to-14-pytorch/notebooks.md).
 
 1. Open [`project/learn_cooling.ipynb`](project/learn_cooling.ipynb).
-2. Click **Select Kernel** at the top right, then choose **PhysicsNeMo**.
+2. Click the kernel name at the top right, and choose the **physicsnemo** environment.
 3. Click **Run All**. It works, but the answers are wrong, because four parts are missing.
 4. Complete the TODOs in order, and run the cell after each one:
 
