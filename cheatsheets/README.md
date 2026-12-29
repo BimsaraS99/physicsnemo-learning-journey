@@ -20,6 +20,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 09 Heat in a rod | [Heat equation](task-09-heat-in-a-rod/heat-equation.md) | Heat conduction, simulation, stability |
 | 13 and 14 PyTorch | [PyTorch](task-13-to-14-pytorch/pytorch.md) | Tensors, slopes, gradient descent, training lines |
 | 13 and 14 PyTorch | [Notebooks](task-13-to-14-pytorch/notebooks.md) | Set up and run `.ipynb` files in VS Code with WSL |
+| 17 First PINN | [PINN](task-17-first-pinn/pinn.md) | Physics loss, check points, training without measurements |
 
 ## By question
 
@@ -47,6 +48,10 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [Does the equation go in the loss or the architecture?](task-00-introduction/physics-informed-training.md#1-where-does-the-equation-go-the-loss-or-the-architecture)
 - [How is the physics error calculated?](task-00-introduction/physics-informed-training.md#2-how-is-the-physics-error-calculated)
 - [Can the architecture change too?](task-00-introduction/physics-informed-training.md#3-can-the-architecture-change-too)
+- [What is a PINN?](task-17-first-pinn/pinn.md#1-what-is-a-pinn)
+- [How do I write the physics loss?](task-17-first-pinn/pinn.md#2-how-do-i-write-the-physics-loss)
+- [What are check points?](task-17-first-pinn/pinn.md#3-what-are-check-points)
+- [Can a PINN learn without measurements?](task-17-first-pinn/pinn.md#4-can-a-pinn-learn-without-measurements)
 
 ### Choosing a method
 
@@ -100,6 +105,12 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [What are the three training lines?](task-13-to-14-pytorch/pytorch.md#4-what-are-the-three-training-lines)
 - [Why does a network need an activation function?](task-13-to-14-pytorch/pytorch.md#5-why-does-a-network-need-an-activation-function)
 - [How do I get dT/dt from a network?](task-13-to-14-pytorch/pytorch.md#6-how-do-i-get-dtdt-from-a-network)
+- [What is k?](task-13-to-14-pytorch/pytorch.md#7-what-is-k)
+- [Is k different for each motor?](task-13-to-14-pytorch/pytorch.md#8-is-k-different-for-each-motor)
+- [What is the equation in the cooling function?](task-13-to-14-pytorch/pytorch.md#9-what-is-the-equation-in-the-cooling-function)
+- [Can the model predict where there is no sensor?](task-13-to-14-pytorch/pytorch.md#10-can-the-model-predict-where-there-is-no-sensor)
+- [What is overfitting?](task-13-to-14-pytorch/pytorch.md#11-what-is-overfitting)
+- [What do the PyTorch results mean? (figures)](../tasks/task-13-to-14-pytorch/results/explained/README.md)
 
 ### Notebooks
 

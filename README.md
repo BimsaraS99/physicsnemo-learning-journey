@@ -27,9 +27,10 @@ before the equipment fails.
 | 05 | [Matplotlib: plots and temperature maps](tasks/task-05-matplotlib/LESSON.md) | Done |
 | 06 to 08 | [Maths behind physics-informed models](tasks/task-06-to-08-maths-for-physics/LESSON.md) | Done |
 | 09 | [Simulate heat in a metal rod](tasks/task-09-heat-in-a-rod/LESSON.md) | Done |
-| 13 and 14 | [Learning from data with PyTorch](tasks/task-13-to-14-pytorch/LESSON.md) | Next |
+| 13 and 14 | [Learning from data with PyTorch](tasks/task-13-to-14-pytorch/LESSON.md) | Done |
+| 17 | [First physics-informed neural network](tasks/task-17-first-pinn/LESSON.md) | Next |
 
-The full path has 38 tasks. Tasks 10 to 12 come later: see the [shorter path](COURSE_PLAN.md#shorter-path) in the course plan.
+The full path has 38 tasks. Tasks 10 to 12, 15 and 16 come later: see the [shorter path](COURSE_PLAN.md#shorter-path) in the course plan.
 
 ## Cheat sheets
 
