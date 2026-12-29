@@ -58,3 +58,37 @@ slope = torch.autograd.grad(T.sum(), t)[0]
 ```
 
 To use this slope inside a training loss, add `create_graph=True`.
+
+## 7. What is k?
+
+The cooling rate: how fast the motor loses heat. A bigger `k` means faster cooling.
+
+![Cooling curves for three values of k](../../tasks/task-13-to-14-pytorch/results/explained/1_what_k_means.png)
+
+## 8. Is k different for each motor?
+
+Yes, and it also falls when a motor's cooling gets worse. It stays the same during one cooling test. So compare a
+motor's `k` with its own normal value, not with other motors.
+
+## 9. What is the equation in the cooling function?
+
+Newton's law of cooling, in its solved form:
+
+```text
+T(t) = T_air + (T_start - T_air) x e^(-k t)
+```
+
+In words: air temperature + the extra heat that is still left. It assumes that the motor is off, has one temperature
+everywhere, and that the air temperature and `k` do not change.
+
+## 10. Can the model predict where there is no sensor?
+
+Not this one. Its only input is time, so it knows only the place of the sensor. To predict other places, the model needs
+position as an input, plus information about those places: more sensors, simulation data or a physics equation.
+
+## 11. What is overfitting?
+
+The model learns the errors in the measurements, not only the real pattern. The loss gets lower, but the predictions
+get worse.
+
+![After too much training the curve bends to reach every measurement](../../tasks/task-13-to-14-pytorch/results/explained/3_too_much_training.png)
