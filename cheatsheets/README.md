@@ -21,6 +21,9 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 13 and 14 PyTorch | [PyTorch](task-13-to-14-pytorch/pytorch.md) | Tensors, slopes, gradient descent, training lines |
 | 13 and 14 PyTorch | [Notebooks](task-13-to-14-pytorch/notebooks.md) | Set up and run `.ipynb` files in VS Code with WSL |
 | 17 First PINN | [PINN](task-17-first-pinn/pinn.md) | Physics loss, check points, why data matters, PINN or surrogate for complex simulations |
+| 18 Heat PINN | [Heat PINN](task-18-heat-pinn/heat-pinn.md) | Learning without data, ground truth, the full loss formula |
+| 21 PhysicsNeMo models | [Models](task-21-physicsnemo-models/models.md) | Make, save and load a model, one model for many motors |
+| 22 PhysicsInformer | [PhysicsInformer](task-22-physics-informer/physics-informer.md) | Write an equation, get the physics error |
 
 ## By question
 
@@ -54,7 +57,22 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [Can a PINN learn without measurements?](task-17-first-pinn/pinn.md#4-can-a-pinn-learn-without-measurements)
 - [If physics alone works, why do we need data?](task-17-first-pinn/pinn.md#5-if-physics-alone-works-why-do-we-need-data)
 - [Does a complex simulation need many equations in the loss?](task-17-first-pinn/pinn.md#6-does-a-complex-simulation-need-many-equations-in-the-loss)
+- [How can a network learn without data?](task-18-heat-pinn/heat-pinn.md#1-how-can-a-network-learn-without-data)
+- [What do we give the network?](task-18-heat-pinn/heat-pinn.md#2-what-do-we-give-the-network)
+- [Does the equation give the GT temperature?](task-18-heat-pinn/heat-pinn.md#3-does-the-equation-give-the-gt-temperature)
+- [What does the full loss look like? (formulas)](task-18-heat-pinn/heat-pinn.md#4-what-does-the-full-loss-look-like)
+- [Does the code switch between the losses?](task-18-heat-pinn/heat-pinn.md#5-does-the-code-switch-between-the-losses)
+- [Why are the start and edges needed?](task-18-heat-pinn/heat-pinn.md#6-why-are-the-start-and-edges-needed)
 - [What do the PINN results mean? (figures)](../tasks/task-17-first-pinn/results/explained/README.md)
+
+### PhysicsNeMo tools
+
+- [How do I make a PhysicsNeMo model?](task-21-physicsnemo-models/models.md#1-how-do-i-make-a-physicsnemo-model)
+- [How do I save and load it?](task-21-physicsnemo-models/models.md#2-how-do-i-save-and-load-it)
+- [How can one model work for many motors?](task-21-physicsnemo-models/models.md#3-how-can-one-model-work-for-many-motors)
+- [How do I write an equation?](task-22-physics-informer/physics-informer.md#1-how-do-i-write-an-equation)
+- [How do I get the physics error?](task-22-physics-informer/physics-informer.md#2-how-do-i-get-the-physics-error)
+- [What do names like T__x__x mean?](task-22-physics-informer/physics-informer.md#3-what-do-the-names-mean)
 
 ### Choosing a method
 

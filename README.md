@@ -30,8 +30,10 @@ before the equipment fails.
 | 13 and 14 | [Learning from data with PyTorch](tasks/task-13-to-14-pytorch/LESSON.md) | Done |
 | 17 | [First physics-informed neural network](tasks/task-17-first-pinn/LESSON.md) | Done |
 | 18 | [A PINN for heat in a rod](tasks/task-18-heat-pinn/LESSON.md) | Next |
+| 21 | [One PhysicsNeMo model for many motors](tasks/task-21-physicsnemo-models/LESSON.md) | Lesson ready |
+| 22 | [Let PhysicsNeMo check the physics](tasks/task-22-physics-informer/LESSON.md) | Lesson ready |
 
-The full path has 38 tasks. Tasks 10 to 12, 15 and 16 come later: see the [shorter path](COURSE_PLAN.md#shorter-path) in the course plan.
+The full path has 38 tasks. Tasks 10 to 12, 15, 16, 19 and 20 come later: see the [shorter path](COURSE_PLAN.md#shorter-path) in the course plan.
 
 ## Cheat sheets
 
