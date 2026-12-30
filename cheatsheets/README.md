@@ -20,7 +20,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 09 Heat in a rod | [Heat equation](task-09-heat-in-a-rod/heat-equation.md) | Heat conduction, simulation, stability |
 | 13 and 14 PyTorch | [PyTorch](task-13-to-14-pytorch/pytorch.md) | Tensors, slopes, gradient descent, training lines |
 | 13 and 14 PyTorch | [Notebooks](task-13-to-14-pytorch/notebooks.md) | Set up and run `.ipynb` files in VS Code with WSL |
-| 17 First PINN | [PINN](task-17-first-pinn/pinn.md) | Physics loss, check points, training without measurements |
+| 17 First PINN | [PINN](task-17-first-pinn/pinn.md) | Physics loss, check points, why data matters, PINN or surrogate for complex simulations |
 
 ## By question
 
@@ -52,6 +52,9 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [How do I write the physics loss?](task-17-first-pinn/pinn.md#2-how-do-i-write-the-physics-loss)
 - [What are check points?](task-17-first-pinn/pinn.md#3-what-are-check-points)
 - [Can a PINN learn without measurements?](task-17-first-pinn/pinn.md#4-can-a-pinn-learn-without-measurements)
+- [If physics alone works, why do we need data?](task-17-first-pinn/pinn.md#5-if-physics-alone-works-why-do-we-need-data)
+- [Does a complex simulation need many equations in the loss?](task-17-first-pinn/pinn.md#6-does-a-complex-simulation-need-many-equations-in-the-loss)
+- [What do the PINN results mean? (figures)](../tasks/task-17-first-pinn/results/explained/README.md)
 
 ### Choosing a method
 
@@ -59,6 +62,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [If we have a simulation, why use AI?](task-00-introduction/physicsnemo-overview.md#10-if-we-have-a-simulation-why-use-ai)
 - [Why not use a simple neural network?](task-00-introduction/physicsnemo-overview.md#11-why-not-use-a-simple-neural-network)
 - [What is the difference between a PyTorch network and a PhysicsNeMo model?](task-02-first-model/first-model.md#3-what-is-the-difference-between-a-pytorch-network-and-a-physicsnemo-model)
+- [Must the equations be in the loss at all? PINN or surrogate?](task-17-first-pinn/pinn.md#7-must-the-equations-be-in-the-loss-at-all)
 - [Which method should I use?](task-00-introduction/physicsnemo-overview.md#which-method-should-i-use)
 
 ### Python
