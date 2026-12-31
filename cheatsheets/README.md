@@ -21,7 +21,7 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 | 13 and 14 PyTorch | [PyTorch](task-13-to-14-pytorch/pytorch.md) | Tensors, slopes, gradient descent, training lines |
 | 13 and 14 PyTorch | [Notebooks](task-13-to-14-pytorch/notebooks.md) | Set up and run `.ipynb` files in VS Code with WSL |
 | 17 First PINN | [PINN](task-17-first-pinn/pinn.md) | Physics loss, check points, why data matters, PINN or surrogate for complex simulations |
-| 18 Heat PINN | [Heat PINN](task-18-heat-pinn/heat-pinn.md) | Learning without data, ground truth, the full loss formula |
+| 18 Heat PINN | [Heat PINN](task-18-heat-pinn/heat-pinn.md) | Learning without data, the loss formula with numbers, T(0, t), edges, the heat equation |
 | 21 PhysicsNeMo models | [Models](task-21-physicsnemo-models/models.md) | Make, save and load a model, one model for many motors |
 | 22 PhysicsInformer | [PhysicsInformer](task-22-physics-informer/physics-informer.md) | Write an equation, get the physics error |
 
@@ -63,6 +63,11 @@ To search all notes on GitHub, press `/` on the repo page and type a word.
 - [What does the full loss look like? (formulas)](task-18-heat-pinn/heat-pinn.md#4-what-does-the-full-loss-look-like)
 - [Does the code switch between the losses?](task-18-heat-pinn/heat-pinn.md#5-does-the-code-switch-between-the-losses)
 - [Why are the start and edges needed?](task-18-heat-pinn/heat-pinn.md#6-why-are-the-start-and-edges-needed)
+- [How is a loss calculated? (with numbers)](task-18-heat-pinn/heat-pinn.md#7-how-is-a-loss-calculated)
+- [What does T(0, t) mean?](task-18-heat-pinn/heat-pinn.md#8-what-does-t0-t-mean)
+- [Is the edge loss only there to keep both ends at 25 °C?](task-18-heat-pinn/heat-pinn.md#9-is-the-edge-loss-only-there-to-keep-both-ends-at-25-c)
+- [How do I read the heat equation with numbers?](task-18-heat-pinn/heat-pinn.md#10-how-do-i-read-the-heat-equation-with-numbers)
+- [What do the heat PINN results mean? (figures)](../tasks/task-18-heat-pinn/results/explained/README.md)
 - [What do the PINN results mean? (figures)](../tasks/task-17-first-pinn/results/explained/README.md)
 
 ### PhysicsNeMo tools

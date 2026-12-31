@@ -96,3 +96,82 @@ Many answers obey the heat equation. A rod that is 25 °C everywhere obeys it pe
 nothing bends. The start and edges say **which** rod we mean, so only one answer is left.
 
 **A loss near 0 does not prove that the answer is right.** It only means that the network obeys everything you told it.
+
+## 7. How is a loss calculated?
+
+A loss is one number that says how wrong the network is. For example, the left end should be 25 °C, but the network says
+28 °C:
+
+1. Mistake: `28 - 25 = 3`
+2. Squared: `3² = 9`
+3. Take the mean over all the points
+
+Squaring makes +3 and -3 equally bad, and makes big mistakes count much more than small ones.
+
+The physics loss works the same way, but it compares two **speeds**, not two temperatures. For example, with
+`T_t = -0.5` and `T_xx = -6`:
+
+```text
+error = -0.5 - (0.12 x -6) = -0.5 + 0.72 = 0.22
+```
+
+The equation says this point should cool by 0.72 °C each second, but the network cools it by only 0.5.
+
+Now add three example losses, 0.048 (physics), 100 (start) and 4 (edge):
+
+```text
+loss = 1000 x 0.048 + 100 + 4 = 152
+```
+
+Without the 1000, the physics would be only 0.048 of 104, and the network would almost ignore it.
+
+![The loss of four possible answers](../../tasks/task-18-heat-pinn/results/explained/2_loss_of_four_answers.png)
+
+## 8. What does T(0, t) mean?
+
+The brackets hold the two inputs, always in the same order: **T(place, time)**.
+
+| Written | Read it as |
+|---|---|
+| `T(0, 30)` | Left end, after 30 seconds |
+| `T(5, 0)` | Middle, at the start |
+| `T(0, t)` | Left end, at **any time** |
+| `T(10, t)` | Right end, at **any time** |
+| `T(x, 0)` | **Any place**, at the start |
+
+`T(0, t)` is like a sensor fixed to the left end: the place never changes, but the time does.
+
+## 9. Is the edge loss only there to keep both ends at 25 °C?
+
+Yes, that is its only job. But it helps the whole rod, because heat leaves through the ends and every point is connected
+to its neighbours.
+
+The heat equation does not say what is touching the ends. These rods all follow the same equation:
+
+| At the ends | What happens |
+|---|---|
+| Held at 25 °C (our rod) | Heat escapes, and the rod cools towards 25 °C |
+| Held at 60 °C | The rod settles at 60 °C |
+| Insulated | No heat escapes, and the rod stays warm |
+
+This rule is called a **boundary condition**. The start rule is called an **initial condition**.
+
+## 10. How do I read the heat equation with numbers?
+
+$$
+\frac{\partial T}{\partial t} = \alpha \frac{\partial^2 T}{\partial x^2}
+$$
+
+**Speed of heating or cooling = material number x bend.** For points 1 cm apart, the bend is about
+`left - 2 x point + right`:
+
+| Left | Point | Right | Bend | The point |
+|---|---|---|---|---|
+| 80 | 90 | 84 | -16 | Hotter than its neighbours, so it **cools** |
+| 60 | 50 | 60 | +20 | Colder than its neighbours, so it **warms** |
+| 40 | 50 | 60 | 0 | Exactly the average, so it **does not change** |
+
+For the first row, `0.12 x -16 = -1.92`, so the point cools by about 1.9 °C each second at that moment.
+
+The solver uses this equation to **calculate** the next temperature. The PINN uses it to **check** its own answer. For
+more, see the [heat equation cheat sheet](../task-09-heat-in-a-rod/heat-equation.md).
